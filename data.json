@@ -1,0 +1,66 @@
+[
+    {
+        "name": "Dhanush",
+        "math": 97,
+        "physics": 95,
+        "chemistry": 93,
+        "english": 92,
+        "cs": 99
+    },
+    {
+        "name": "Moond",
+        "math": 85,
+        "physics": 82,
+        "chemistry": 88,
+        "english": 90,
+        "cs": 84
+    },
+    {
+        "name": "Ganesh",
+        "math": 56,
+        "physics": 52,
+        "chemistry": 58,
+        "english": 54,
+        "cs": 50
+    },
+    {
+        "name": "Harshit",
+        "math": 40,
+        "physics": 35,
+        "chemistry": 45,
+        "english": 30,
+        "cs": 42
+    },
+    {
+        "name": "Phagna",
+        "math": 65,
+        "physics": 62,
+        "chemistry": 68,
+        "english": 60,
+        "cs": 66
+    },
+    {
+        "name": "Pratik",
+        "math": 76,
+        "physics": 72,
+        "chemistry": 78,
+        "english": 74,
+        "cs": 70
+    },
+    {
+        "name": "Nakul",
+        "math": 100,
+        "physics": 100,
+        "chemistry": 100,
+        "english": 100,
+        "cs": 100
+    },
+    {
+        "name": "Sukamna",
+        "math": 40,
+        "physics": 70,
+        "chemistry": 60,
+        "english": 63,
+        "cs": 56
+    }
+]
